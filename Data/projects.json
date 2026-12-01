@@ -643,15 +643,7 @@
     "date": "2026-08-22",
     "description": "This is a physics lab environment made in Unity for VR, i worked on all the assets and lighting and optimizing the scene to make run on VR Metaquest 3 with 45 Fps stable",
     "links": [],
-    "models": [
-      {
-        "src": "Gallery Resources/models/Physics Scifi Lab/physics-scifi-lab-1796123086507-8voec/[PhyicsEnvironment]-compressed (1).glb",
-        "assets": [
-          "Gallery Resources/models/Physics Scifi Lab/physics-scifi-lab-1796123086507-8voec/[PhyicsEnvironment]-compressed (1).glb"
-        ],
-        "poster": ""
-      }
-    ],
+    "models": [],
     "images": [
       "Physics Scifi Lab/physics-scifi-lab-1796121786711-0-screenshot-329.png"
     ],
@@ -670,12 +662,8 @@
       {
         "type": "video",
         "src": "Gallery Resources/videos/Physics Scifi Lab/physics-scifi-lab-1796121794300-1p78q/physics-scifi-lab-1796121794300-0-movie-006-1.mp4"
-      },
-      {
-        "type": "model",
-        "src": "Gallery Resources/models/Physics Scifi Lab/physics-scifi-lab-1796123086507-8voec/[PhyicsEnvironment]-compressed (1).glb"
       }
     ],
-    "updatedAt": "2026-12-01T11:05:58.936Z"
+    "updatedAt": "2026-12-01T13:50:22.636Z"
   }
 ]
